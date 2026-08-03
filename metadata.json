@@ -1,0 +1,6 @@
+{
+  "name": "TutorFlow",
+  "description": "Crie tutoriais interativos simulados a partir de gravações de tela ou capturas de tela com inteligência artificial Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
